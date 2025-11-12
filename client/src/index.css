@@ -1,0 +1,108 @@
+/* Global reset and styling */
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-roboto: "Roboto", sans-serif; 
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #EDC0D4;
+  color: #333;
+}
+
+.class-container {
+  max-width: 700px;
+  margin: 150px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.weather-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.temp-range {
+  display: flex;
+  justify-content: center;
+  justify-content: space-evenly;
+  flex-direction: row;
+}
+
+.hourly-temps {
+  display: flex;
+  overflow-x: auto;
+  /* enables horizontal scrolling */
+  gap: 1rem;
+  padding: 10px;
+  scroll-behavior: smooth;
+  /* makes scroll nice and smooth */
+}
+
+.hourly-temps::-webkit-scrollbar {
+  display: none;
+}
+
+.hourly-temps {
+  scrollbar-width: none;
+}
+
+.temp-container {
+  flex: 0 0 auto;
+  /* prevents shrinking, keeps boxes same width */
+  background-color: #fef3c6 ;
+  border-radius: 10px;
+  padding: 10px 15px;
+  text-align: center;
+  width: 100px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.search-container {
+  padding-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.daily-summary {
+  display: flex;
+  flex-direction: row;
+  color: aliceblue;
+  justify-content: space-between;
+}
+
+.daily{
+  max-width: 35%;
+  background: #d682ab;
+  margin: 20px;
+  border-radius: 10px;
+  padding: 25px;
+  color: aliceblue;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.icon{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-self: center;
+}
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}
